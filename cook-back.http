@@ -1,0 +1,49 @@
+@cook_back_HostAddress = http://localhost:5200
+###
+//User
+//Get all
+GET {{cook_back_HostAddress}}/api/user
+###
+
+//Get by id
+GET {{cook_back_HostAddress}}/api/user/2
+
+###
+//Delete one
+DELETE {{cook_back_HostAddress}}/api/user/1
+
+###
+//Create User
+POST {{cook_back_HostAddress}}/api/user
+Content-Type: application/json
+
+{
+  "name": "Bilbo",
+  "email": "Bilbo@gmail.com",
+  "password": "bil"
+}
+
+
+//Recipie
+//Get all
+###
+GET {{cook_back_HostAddress}}/api/recipie
+###
+
+//Create
+POST {{cook_back_HostAddress}}/api/recipie
+Content-Type: application/json
+{
+  "Title": "Rec",
+  "Description": "ASdasd asdasdas dasd asd ",
+  "AuthorId": 2
+}
+###
+
+//AUTH
+POST {{cook_back_HostAddress}}/api/auth/register
+Content-Type: application/json
+{
+  "name": "Frodo",
+  "password": "fro"
+}
